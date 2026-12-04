@@ -47,7 +47,7 @@ flowchart TD
     M --> O
     N --> O
 
-    O --> P["<b>Wrong and DK both score zero,<br/>but they do not carry the same information<br/>for subsequent judgment</b>"]
+    O --> P["<b>Wrong and DK both score zero,<br/>but they do not carry the same information<br/>for judgment</b>"]
 
     P --> Q["<i>Empirically Yours</i><br/>Two Ways to Get a Zero"]
     P --> R["Next study<br/>Preregistered experiment"]
