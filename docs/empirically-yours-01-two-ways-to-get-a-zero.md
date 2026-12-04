@@ -20,7 +20,7 @@ One gets the other six wrong.
 
 The other says "I don't know" six times.
 
-Same financial knowledge score. We wanted to know whether that made sense.
+Same investment knowledge score. We wanted to know whether that made sense.
 
 ## What we did
 
@@ -29,6 +29,8 @@ We used the 2024 FINRA Investor Survey — 2,861 people who own investments and 
 Then we needed something for it to matter *for*.
 
 The same survey asks whether respondents would invest in an opportunity promising a guaranteed, risk-free 25% annual return for five years. There is no such thing. That's the point. People could answer yes, no, or don't know.
+
+This is a hypothetical question about what people say they would do. It doesn't tell us whether anyone has actually been defrauded.
 
 So the question became testable: among people who got the same number right, does it matter whether the rest were wrong answers or don't-knows?
 
@@ -102,7 +104,7 @@ That's why the next question needs an experiment.
 
 ## So what?
 
-Financial knowledge scores usually ask one question:
+Knowledge scores usually ask one question:
 
 How many did you get right?
 

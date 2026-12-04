@@ -6,7 +6,7 @@ Wrong answer: zero. Don't know: zero. Same score — but are they telling us the
 
 Among investors who answered the same number of knowledge questions correctly, each additional "don't know" in place of a wrong answer was associated with about a **4.7 percentage-point lower probability** of accepting an investment promising a guaranteed, risk-free 25% annual return (95% CI: 3.4 to 5.9; 2,796 respondents). Estimated directly as a one-answer swap among respondents with at least one wrong answer, the figure is the same: 4.7 points (95% CI: 3.4 to 6.0).
 
-**What it does not show:** why respondents select "don't know," that "don't know" is inherently beneficial, or that changing how people answer would improve their judgment. Nobody was assigned to say "I don't know."
+**What it does not show:** why respondents select "don't know," that "don't know" is inherently beneficial, or that changing how people answer would improve their judgment. Nobody was assigned to say "I don't know." The outcome (G43) is a stated intention in response to a hypothetical proposition; it is not a measure of actual fraud victimization or real-world investment behavior.
 
 📖 [**Read the story**](docs/empirically-yours-01-two-ways-to-get-a-zero.md) (Empirically Yours №1) · 🔁 [**Reproduce it**](#reproduce-it) · 📎 [**Cite it**](CITATION.cff)
 
@@ -92,7 +92,7 @@ flowchart TD
     M --> O
     N --> O
 
-    O --> P["<b>Wrong and DK both score zero,<br/>but they do not carry the same information<br/>for subsequent judgment</b>"]
+    O --> P["<b>Wrong and DK both score zero,<br/>but they do not carry the same information<br/>for judgment</b>"]
 
     P --> Q["<i>Empirically Yours</i><br/>Two Ways to Get a Zero"]
     P --> R["Next study<br/>Preregistered experiment"]

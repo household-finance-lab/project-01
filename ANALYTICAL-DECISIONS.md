@@ -250,7 +250,7 @@ Both of these are true and they answer different questions:
 - In the **Don't-know-versus-No equation**, the coefficient on `n_dk` falls from +.1007 to +.0286 (p = .519) when the 30-item index is added.
 - The **AME on P(G43 = Don't know)** falls from +.0377 to +.0266 and remains significant at p < .001.
 
-**Correct wording:** adjustment for non-quiz DK responding **attenuates the association between quiz DK and subsequently selecting DK on G43, but does not eliminate it.** Under the 30-item measure the AME declines from 3.77 to 2.66 percentage points, roughly one-third.
+**Correct wording:** adjustment for non-quiz DK responding **attenuates the association between quiz DK and selecting DK on G43, but does not eliminate it.** Under the 30-item measure the AME declines from 3.77 to 2.66 percentage points, roughly one-third.
 
 | Non-quiz adjustment | AME on P(DK) | SE | 95% CI |
 |---|---:|---:|---|

@@ -21,7 +21,7 @@ Both of these are true and they answer different questions:
 
 The AME is the study's stated primary quantity. The coefficient is a contrast against the *No* category alone; the AME accounts for the fact that `n_dk` also strongly reduces P(Yes), which mechanically raises P(Don't know).
 
-The correct wording is: **adjustment for non-quiz DK responding attenuates the association between quiz DK and subsequently selecting DK on G43, but does not eliminate it.** Under the 30-item measure the AME declines from 3.77 to 2.66 percentage points, roughly one-third. The earlier statement, and anything written from it, needs correcting.
+The correct wording is: **adjustment for non-quiz DK responding attenuates the association between quiz DK and selecting DK on G43, but does not eliminate it.** Under the 30-item measure the AME declines from 3.77 to 2.66 percentage points, roughly one-third. The earlier statement, and anything written from it, needs correcting.
 
 **Standing rule adopted from this error:** attenuation claims are made on the AME scale, because that is the study's stated estimand. A coefficient in one equation of a multinomial model is not a probability-scale association and must not be reported as one.
 
