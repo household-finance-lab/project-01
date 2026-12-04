@@ -50,9 +50,9 @@ NFCS — the nearest neighbor by dataset.
 
 Proposed replacing DK using sample proportions; showed the gender gap in objective knowledge is almost entirely attributable to the gender differential in DK propensity.
 
-**Bazley, W. J., Bonaparte, Y., & Korniotis, G. M. (2021). Financial self-awareness: Who knows what they don't know? *Finance Research Letters*, 38, 101445.** *(Published version, not the SSRN working paper.)*
+**Bazley, W. J., Bonaparte, Y., & Korniotis, G. M. (2021). Financial self-awareness: Who knows what they don't know? *Finance Research Letters*, 38, 101445. https://doi.org/10.1016/j.frl.2020.101445** *(Published version, not the SSRN working paper.)*
 
-**Bertola, G., & Lo Prete, A. (2025). Who prefers guessing to admitting they don't know? Measurement error in financial literacy surveys. *Journal of Economic Behavior & Organization*, 233, 107003.**
+**Bertola, G., & Lo Prete, A. (2025). Who prefers guessing to admitting they don't know? Measurement error in financial literacy surveys. *Journal of Economic Behavior & Organization*, 233, 107003. https://doi.org/10.1016/j.jebo.2025.107003**
 
 Structural model of guessing using two waves of Italian financial-literacy data.
 
@@ -74,7 +74,7 @@ Removing the DK option raises measured knowledge, and part of that increase is g
 
 **Relevance to this study:** the Fed notes that a larger conversion share is expected on an item with only two answer choices. That is federal-agency precedent for treating guess probability as an item property — the argument behind our item audit and behind the experiment we are designing.
 
-**Bucher-Koenen, T., Alessie, R., Lusardi, A., & van Rooij, M. (2025). Fearless woman: Financial literacy, confidence, and stock market participation. _Management Science_, 71(9), 7414–7430. https://doi.org/10.1287/mnsc.2023.00425**
+**Bucher-Koenen, T., Alessie, R., Lusardi, A., & van Rooij, M. (2025). Fearless woman: Financial literacy, confidence, and stock market participation. *Management Science*, 71(9), 7414–7430. https://doi.org/10.1287/mnsc.2023.00425**
 
 Dutch panel; within-subject, the same respondents six weeks apart.
 
@@ -82,13 +82,21 @@ Dutch panel; within-subject, the same respondents six weeks apart.
 
 ## 5. FINRA's own work
 
-**Urban, C., & Valdes, O. (2022). *Why Is Measured Financial Literacy Declining and What Does It Mean? Maybe We Just "Don't Know."* FINRA Foundation Insights, August 2022.**
+**Urban, C., & Valdes, O. (2022). *Why Is Measured Financial Literacy Declining and What Does It Mean? Maybe We Just "Don't Know."* Insights: Financial Capability, FINRA Investor Education Foundation, August 2022. https://www.finrafoundation.org/sites/finrafoundation/files/Why-Is-Measured-Financial-Literacy-Declining.pdf**
 
-Across five NFCS waves (2009–2021), mean correct fell from 2.99 to 2.58 out of 5 while mean DK rose from 1.22 to 1.45. **The rise in DK accounts for roughly 75% of the drop in measured financial knowledge.** Excluding DK from incorrect, the incorrect count still rose, so the decline holds among those who attempt. FINRA states the causes are unclear.
+Across five NFCS waves (2009–2021), mean correct fell from 2.99 to 2.58 out of 5 while mean DK rose from 1.22 to 1.45 (figure values). **The brief reports that the rise in DK accounts for 75 percent of the drop in measured financial knowledge** (the brief does not describe how this share was computed). Excluding DK from incorrect, the incorrect count still rose, so the decline holds among those who attempt. FINRA states the causes are unclear.
 
 **Scope:** this covers the five-item Big Five on the State-by-State survey, not the eleven-item Investor Survey quiz we use.
 
-Also from FINRA's 2024 Investor Survey report: investors who rate their own knowledge highly answer more questions incorrectly, and 51% of them accept the guaranteed-return proposition. This establishes that knowledge, self-assessed knowledge, and judgment can diverge within the Investor Survey, providing important context for our analysis of incorrect and DK responses.
+**Marley-Payne, J., Fontes, A., & Valdes, O. (2024). *You Know More Than You Think: Unrealized Knowledge in "Don't Know" Responses to Financial Knowledge Questions*. Insights: Financial Capability, FINRA Investor Education Foundation, December 2024. https://finrafoundation.org/sites/finrafoundation/files/2024-12/dont-know-finance-knowledge-brief.pdf**
+
+AmeriSpeak (NORC) panel, 2021, 1,680 U.S. adults; Big 3 financial knowledge items plus five investing items; respondents randomly assigned to receive or not receive a DK option. Among those offered DK, correct and incorrect answers are compared with DK as the reference category across four positive and four negative financial behaviors (e.g., savings and retirement accounts, taxable investments, payday loans). Incorrect answers were associated with more positive behaviors than DK but were no better than DK on negative behaviors.
+
+**Relevance to this study:** the closest prior work. With correct and incorrect answers entered as indicators against DK, its incorrect-versus-DK contrast appears to be the same comparison we make (the brief does not state the specification in full). The differences are the instrument (Big 3 and five investing items, not the eleven-item Investor Survey quiz), the sample (general adult population, not investors), and the outcome (reported financial behaviors, not response to an implausible investment proposition).
+
+**Lin, J. T., Bumcrot, C., Valdes, O., Mottola, G., Sarver, S., Ganem, R., Kieffer, C., & Walsh, G. (2025). *Investors in the United States: A Report of the National Financial Capability Study* (4th ed.). FINRA Investor Education Foundation. https://www.finrafoundation.org/sites/finrafoundation/files/2025-11/NFCS_Investor_Survey_Report_White_Paper.pdf**
+
+The source report for the 2024 Investor Survey. Investors who rate their own investing knowledge highly (5–7 on a 7-point scale) answer more quiz questions correctly and also more incorrectly than those who rate it low (6.0 vs 4.1 correct; 3.5 vs 2.8 incorrect), and FINRA reports that a majority (51 percent) of these self-rated high-knowledge investors are unable to identify the warning signs of fraud (p. 32). Overall, half of investors say they would invest in the guaranteed, risk-free 25% offer. This establishes that knowledge, self-assessed knowledge, and judgment can diverge within the Investor Survey, providing important context for our analysis of incorrect and DK responses.
 
 ---
 
@@ -97,6 +105,7 @@ Also from FINRA's 2024 Investor Survey report: investors who rate their own know
 **We do not claim:**
 
 - to have discovered that DK and incorrect responses differ — Mondak (1999–2004); Cucinelli & Soana (2023)
+- to have first compared incorrect and DK responses with correct answers in the model — Marley-Payne, Fontes & Valdes (2024), for financial behaviors
 - to have first modeled DK as a separate dimension — Aristei et al. (2025)
 - to have first shown that removing DK inflates measured knowledge — Tranfaglia et al. (2024); Bucher-Koenen et al. (2025)
 - to have first documented gendered DK propensity — Kim & Mountain (2019), and a large literature behind it
@@ -107,7 +116,7 @@ Also from FINRA's 2024 Investor Survey report: investors who rate their own know
 1. **The instrument.** The U.S. studies identified in this review primarily use the Big Three or Big Five; we did not identify prior work applying this approach to the NFCS Investor Survey's eleven-item quiz.
 2. **Format heterogeneity.** Two to five answer options across items, so guess probability ranges from .20 to .50, and DK rates reach 40%. The Big Five lacks this variation. Two items are answered *below chance* by those who attempt them, which we believe is undocumented for this instrument.
 3. **Judgment in the same instrument.** These respondents are investors making real decisions, and the same survey carries a behavioral judgment item (G43).
-4. **Holding demonstrated knowledge constant.** The incorrect-versus-DK substitution at a fixed number correct is, as far as we can tell, not estimated elsewhere.
+4. **Holding demonstrated knowledge constant, for a judgment outcome.** Marley-Payne, Fontes & Valdes (2024) compare incorrect with DK responses for reported financial behaviors. As far as we can tell, the incorrect-versus-DK substitution at a fixed number correct has not been estimated for response to an implausible investment proposition, or on the Investor Survey quiz.
 
 ---
 ## Contributing
