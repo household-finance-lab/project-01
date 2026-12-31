@@ -6,6 +6,10 @@ This document records the consequential analytical choices made in Household Fin
 
 ---
 
+**Correction — December 2026.** The predictive figures quoted in Sections 21, 22 and 26 were updated to match the committed result tables in `output/tables/`. No model was re-estimated and no conclusion changed.
+
+---
+
 ## 1. Status of the study
 
 **Decision:** Treat the project as exploratory observational research.
@@ -315,17 +319,17 @@ Because `WGT1` does not post-stratify on gender, subgroup interpretation remains
 
 **Decision:** Emphasize macro AUC, log loss, and Brier score; treat classification accuracy as secondary.
 
-**Why:** Across folds, the probability-quality and discrimination improvements were substantially more stable than the small accuracy improvement. Fold-paired, the DK-augmented model beat the correct-only model on AUC in 48 of 50 folds and on log loss in 49 of 50, but on accuracy in only 36 of 50, with a standard deviation across folds larger than the mean gain.
+**Why:** Across folds, the probability-quality and discrimination improvements were substantially more stable than the small accuracy improvement. Fold-paired, the DK-augmented model beat the correct-only model on AUC in 46 of 50 folds and on log loss in 46 of 50, but on accuracy in only 35 of 50, with a standard deviation across folds larger than the mean gain.
 
 ## 22. Reject the first nested-model interpretation after detecting order dependence
 
-**Initial observation:** In the nested predictive sequence, adding `n_correct` after demographics improved macro AUC only modestly (+.0042), whereas adding `n_dk` next produced a much larger increment (+.0175). An early interpretation was that the "discarded" DK variable carried roughly four times the predictive value of the conventional correct count.
+**Initial observation:** In the nested predictive sequence, adding `n_correct` after demographics improved macro AUC only modestly (+.0045), whereas adding `n_dk` next produced a much larger increment (+.0172). An early interpretation was that the "discarded" DK variable carried roughly four times the predictive value of the conventional correct count.
 
 **Decision:** Do not retain that interpretation.
 
 **How the problem was identified — provenance.** This was raised when Lena Gan reviewed a draft, not by the analysis code's own diagnostics. We record that because the value of this file depends on it being an accurate account of how conclusions arrived.
 
-**Why the interpretation failed:** `n_correct` and `n_dk` correlate at −.68. The increment for each variable depends on which predictors are already in the model. Reversing the entry order changes the baseline against which its added predictive value is measured, so nested increments cannot be treated as an order-invariant allocation of importance. Reversing the order gave +.0098 for DK entering first and +.0119 for correct entering second — four-to-one became roughly six-to-five. The original ratio was a property of the **sequence**; it did not identify an intrinsic ranking of the variables. Lena Gan first reran the models in reverse order; Sara Kay then ran them in Python. The symmetric comparison in Section 23 followed.
+**Why the interpretation failed:** `n_correct` and `n_dk` correlate at −.68. The increment for each variable depends on which predictors are already in the model. Reversing the entry order changes the baseline against which its added predictive value is measured, so nested increments cannot be treated as an order-invariant allocation of importance. Reversing the order gave +.0095 for DK entering first and +.0122 for correct entering second — four-to-one became roughly five-to-four. The original ratio was a property of the **sequence**; it did not identify an intrinsic ranking of the variables. Lena Gan first reran the models in reverse order; Sara Kay then ran them in Python. The symmetric comparison in Section 23 followed.
 
 This was a substantive analytical correction, not a presentation change.
 
@@ -369,7 +373,7 @@ The Stata analysis indicates that DK and incorrect responses are not behaviorall
 
 **Decision:** Retain class-specific discrimination rather than report only macro AUC.
 
-One-vs-rest AUC for the No class was .546 in the incorrect-count model, against .695 for Don't know and .683 for Yes.
+One-vs-rest AUC for the No class was .539 in the incorrect-count model, against .693 for Don't know and .681 for Yes.
 
 **Interpretation:** the variables in this study say much more about acceptance and withholding judgment than about what produces active rejection of the proposition. We do not infer a psychological explanation for rejection from this feature set. This also shapes future experimental design: a study intended to explain active rejection needs measures constructed for that outcome.
 
