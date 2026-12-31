@@ -436,6 +436,8 @@ These are stated throughout this file and collected here.
 - **Observational and cross-sectional.** No respondent was assigned to select DK. All results are associations, not causal effects (Section 1).
 - **Exploratory.** The working expectation was formalized after a related result was already known (Section 1).
 - **Hypothetical outcome.** G43 records a stated response to a hypothetical proposition. It does not measure fraud victimization or real investment behavior, and some respondents may have treated the guarantee as a premise of the question (Section 27).
+- **Mostly a shift to "don't know," not to "no."** In the primary model, most of the lower probability of "yes" appears as a higher probability of answering "don't know" to the offer (3.8 points; Section 16a). The increase in "no" was 0.9 points, and its interval included zero (95% CI: −0.3 to 2.1).
+- **Investors only.** The results describe respondents to one 2024 survey of investors (Section 2) and one question. They may not apply to other adults or other offers.
 - **Reasons for DK are not observed.** The data do not show why respondents select DK (Section 32).
 - **Weights and design information.** `WGT1` post-stratifies on age and education only, and FINRA does not release PSU or stratum identifiers sufficient to reconstruct a clustered design (Section 3).
 - **Partial control for general DK responding.** The non-quiz DK index is measured with error and does not fully account for unobserved response tendencies (Section 14).
@@ -456,4 +458,4 @@ These are unresolved pieces of the reproducibility record. They are not analyses
 
 ---
 
-*This file is the curated decision record. Machine-generated decision logs from the Stata run are retained separately in `output/` as supporting provenance.*
+*This file is the curated decision record. When you reproduce the study, the Stata scripts also write raw decision logs to `output/` (`build-decisions.txt` and `analysis-decisions.txt`); those files are not committed.*

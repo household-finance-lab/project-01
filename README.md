@@ -68,61 +68,11 @@ the root and nothing needs editing.
 
 ## Study workflow
 
-```mermaid
-flowchart TD
-    A["<b>2024 NFCS Investor Survey</b><br/>N = 2,861"]
-    B["<b>2024 NFCS State-by-State Survey</b><br/>N = 25,539"]
-    C["<b>01_build.do</b><br/>Merge 1:1 on NFCSID<br/>Validation gate vs FINRA published figures<br/>Construct quiz tallies and outcome"]
+Two surveys feed one Stata build, which then splits into three branches: the Stata analysis, the Python prediction and the measurement check. The full diagram is in [`docs/workflow.md`](docs/workflow.md).
 
-    A --> C
-    B --> C
-
-    C --> D["Full built data<br/>N = 2,861"]
-    C --> E["Strict analytic data<br/>N = 2,797<br/><i>quiz refusals dropped</i>"]
-
-    D -.->|loose-sample robustness| F
-    E --> F["<b>02_analyze.do</b><br/>Survey-weighted multinomial logit<br/>Average marginal effects<br/>Item audit, robustness, heterogeneity"]
-    E --> G["Python common sample<br/>N = 2,783"]
-    E --> H["<b>05_nonquiz_dk_sensitivity.py</b><br/>Measurement sensitivity of the<br/>auxiliary non-quiz DK control"]
-
-    G --> I["<b>03_nested_prediction.py</b><br/>Repeated stratified 5-fold CV x 10"]
-    G --> J["<b>04_symmetric_comparison.py</b><br/>Equal-sized model comparison"]
-
-    F --> K["<b>Inferential result</b><br/>At a fixed number correct,<br/>substituting DK for a wrong answer is<br/><i>associated with</i> a lower probability<br/>of accepting G43"]
-    I --> L["Out-of-sample evidence"]
-    J --> L
-    L --> M["<b>Predictive result</b><br/>The wrong-answer count alone captures<br/>most of the discrimination added by<br/>the full correct/DK composition"]
-    H --> N["<b>Sensitivity result</b><br/>The P(Yes) association is stable across<br/>every non-quiz DK construction<br/>(30-item, 69-item, battery-balanced)"]
-
-    K --> O["Joint interpretation"]
-    M --> O
-    N --> O
-
-    O --> P["<b>Wrong and DK both score zero,<br/>but they do not carry the same information<br/>for judgment</b>"]
-
-    P --> Q["<i>Empirically Yours</i><br/>Two Ways to Get a Zero"]
-    P --> R["Next study<br/>Preregistered experiment"]
-
-    classDef source fill:#e8eef5,stroke:#1f3a5f,stroke-width:1px,color:#12263a
-    classDef code fill:#eaf0e6,stroke:#4a6b3a,stroke-width:1px,color:#22331a
-    classDef data fill:#ffffff,stroke:#8a94a0,stroke-width:1px,color:#12263a
-    classDef result fill:#f7f0e0,stroke:#8a6d1f,stroke-width:1px,color:#3d2f08
-    classDef headline fill:#1f3a5f,stroke:#1f3a5f,stroke-width:1px,color:#ffffff
-    classDef output fill:#ffffff,stroke:#1f3a5f,stroke-width:2px,color:#12263a
-
-    class A,B source
-    class C,F,H,I,J code
-    class D,E,G data
-    class K,L,M,N,O result
-    class P headline
-    class Q,R output
-```
-
-**How to read it.** The three branches answer different questions. Stata estimates the survey-weighted association; Python asks what predicts responses out of sample; the measurement-sensitivity branch asks whether the auxiliary non-quiz DK construction changes the inferential result. They complement one another, but none converts this observational study into a causal design.
+The three branches answer different questions. Stata estimates the survey-weighted association; Python asks what predicts responses out of sample; the measurement-sensitivity branch asks whether the auxiliary non-quiz DK construction changes the inferential result. They complement one another, but none converts this observational study into a causal design.
 
 The sample moves from 2,861 Investor Survey respondents to 2,797 after the strict quiz-refusal rule, 2,796 where valid G43 is required, and 2,783 for the common predictive comparison.
-
-See [`docs/workflow.md`](docs/workflow.md) for the full workflow notes.
 
 ## Reproduce it
 
