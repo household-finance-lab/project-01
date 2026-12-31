@@ -1967,12 +1967,12 @@ end of do-file
 RUN COMPLETE.
 
 . display as text "Decisions log: $OUT/analytical-decisions-raw.txt"
-Decisions log: /Users/lenagan/Desktop/HFL_Project1_Output/analytical-decisions-raw.txt
+Decisions log: HFL_Project1_Output/analytical-decisions-raw.txt
 
 . 
 . log close
       name:  <unnamed>
-       log:  /Users/lenagan/Desktop/HFL_Project1_Output/hfl_p1_dk_g43.log
+       log:  HFL_Project1_Output/hfl_p1_dk_g43.log
   log type:  text
  closed on:  18 Aug 2026, 17:39:58
 ----------------------------------------------------------------------------------------------------
@@ -1983,8 +1983,8 @@ end of do-file
 . do "/var/folders/gh/09k67mdn3ks9zh6wymygw2880000gn/T//SD06348.000000"
 
 . save "$OUT/nfcs_p1_final_analytic.dta", replace
-(file /Users/lenagan/Desktop/HFL_Project1_Output/nfcs_p1_final_analytic.dta not found)
-file /Users/lenagan/Desktop/HFL_Project1_Output/nfcs_p1_final_analytic.dta saved
+(file HFL_Project1_Output/nfcs_p1_final_analytic.dta not found)
+file HFL_Project1_Output/nfcs_p1_final_analytic.dta saved
 
 . 
 end of do-file
@@ -1992,7 +1992,7 @@ end of do-file
 . do "/var/folders/gh/09k67mdn3ks9zh6wymygw2880000gn/T//SD06348.000000"
 
 . export delimited using "$OUT/nfcs_p1_final_analytic.csv", replace
-(file /Users/lenagan/Desktop/HFL_Project1_Output/nfcs_p1_final_analytic.csv not found)
-file /Users/lenagan/Desktop/HFL_Project1_Output/nfcs_p1_final_analytic.csv saved
+(file HFL_Project1_Output/nfcs_p1_final_analytic.csv not found)
+file HFL_Project1_Output/nfcs_p1_final_analytic.csv saved
 
 . 

@@ -259,8 +259,8 @@ end of do-file
 . * The saved copy is what makes the loose-sample robustness reproducible. It
 . * holds all 2,861 respondents with every derived variable already built.
 . save "$OUT/nfcs_p1_validated_full.dta", replace
-(file /Users/lenagan/Desktop/HFL_Project1_Output/nfcs_p1_validated_full.dta not found)
-file /Users/lenagan/Desktop/HFL_Project1_Output/nfcs_p1_validated_full.dta saved
+(file HFL_Project1_Output/nfcs_p1_validated_full.dta not found)
+file HFL_Project1_Output/nfcs_p1_validated_full.dta saved
 
 . display as text "  Validated full dataset saved (n = 2,861)."
   Validated full dataset saved (n = 2,861).
