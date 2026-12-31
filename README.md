@@ -150,6 +150,8 @@ python code/06_discrete_substitution.py      # literal one-answer swap vs. the a
 - **Lena Gan, PhD, CFP®, CIMA®**
 - **Sara Kay** ([sarakay.me](https://sarakay.me))
 
+AI tools assisted with the analysis. The research questions, design, interpretation and decisions are the authors' own. The authors ran all code and verified all results.
+
 ## Tell us we're wrong
 
 Open an Issue on this repository, or email householdfinancelab@gmail.com. Corrections, failed reproductions, and "you've mischaracterized my paper" messages are all welcome — that's a large part of why the work is here.
