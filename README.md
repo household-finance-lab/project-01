@@ -2,9 +2,15 @@
 
 **Household Finance Lab · Project 1 · 2024 NFCS Investor Survey**
 
+First released August 2026. Text revised December 2026.
+
 Wrong answer: zero. Don't know: zero. Same score — but are they telling us the same thing?
 
 Among investors who answered the same number of knowledge questions correctly, each additional "don't know" in place of a wrong answer was associated with about a **4.7 percentage-point lower probability** of accepting an investment promising a guaranteed, risk-free 25% annual return (95% CI: 3.4 to 5.9; 2,796 respondents). Estimated directly as a one-answer swap among respondents with at least one wrong answer, the figure is the same: 4.7 points (95% CI: 3.4 to 6.0).
+
+**How far it holds:** the estimate stayed between 4.0 and 4.7 points across the primary and auxiliary-measure sensitivity specifications. A separate Yes-versus-No analysis, which excludes respondents who answered "don't know" to the offer, gave a smaller 2.9 points (95% CI: 1.3 to 4.6; 1,828 respondents).
+
+**Where the difference goes:** in the primary model, most of the lower probability of "yes" appears as a higher probability of answering "don't know" to the offer (3.8 points; 95% CI: 2.7 to 4.8). The increase in "no" was 0.9 points, and its interval included zero (95% CI: −0.3 to 2.1).
 
 **What it does not show:** why respondents select "don't know," that "don't know" is inherently beneficial, or that changing how people answer would improve their judgment. Nobody was assigned to say "I don't know." The outcome (G43) is a stated intention in response to a hypothetical proposition; it is not a measure of actual fraud victimization or real-world investment behavior.
 
@@ -20,7 +26,7 @@ Among investors who answered the same number of knowledge questions correctly, e
 
 ## What this study supports
 
-Among Investor Survey respondents with the same number of correct quiz answers, replacing an incorrect response with a "don't know" is associated with a lower probability of accepting the implausible proposition. The association remained across the inferential specifications examined and across every defensible construction of the auxiliary non-quiz DK control.
+Among Investor Survey respondents with the same number of correct quiz answers, replacing an incorrect response with a "don't know" is associated with a lower probability of accepting the implausible proposition. The association remained across the inferential specifications examined, though it was smaller in the Yes-versus-No analysis, and across every defensible construction of the auxiliary non-quiz DK control.
 
 The predictive analysis adds a different result. Out of sample, the number of wrong answers alone captured most (about 90%) of the improvement in discrimination that the full correct/DK response composition added over demographics, though overall discrimination remained modest. For this judgment, a correct-answer total alone discards useful information about whether the remaining responses were wrong or "don't know." That does not mean "don't know" should receive credit as demonstrated knowledge.
 
