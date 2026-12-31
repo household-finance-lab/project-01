@@ -429,6 +429,21 @@ Those are questions for a prospective experiment.
 
 ---
 
+## 33. Limitations
+
+These are stated throughout this file and collected here.
+
+- **Observational and cross-sectional.** No respondent was assigned to select DK. All results are associations, not causal effects (Section 1).
+- **Exploratory.** The working expectation was formalized after a related result was already known (Section 1).
+- **Hypothetical outcome.** G43 records a stated response to a hypothetical proposition. It does not measure fraud victimization or real investment behavior, and some respondents may have treated the guarantee as a premise of the question (Section 27).
+- **Reasons for DK are not observed.** The data do not show why respondents select DK (Section 32).
+- **Weights and design information.** `WGT1` post-stratifies on age and education only, and FINRA does not release PSU or stratum identifiers sufficient to reconstruct a clustered design (Section 3).
+- **Partial control for general DK responding.** The non-quiz DK index is measured with error and does not fully account for unobserved response tendencies (Section 14).
+- **Gender differences unresolved.** The interval for the gender contrast includes zero and is too wide to show that the associations are equivalent (Section 19).
+- **Modest prediction.** Overall discrimination is modest, and the models barely identify respondents who rejected the proposition (Sections 23 and 26).
+
+---
+
 ## What remains open
 
 These are unresolved pieces of the reproducibility record. They are not analyses required before Project 1 can be considered complete.
